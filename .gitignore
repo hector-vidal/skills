@@ -9,7 +9,8 @@
 __MACOSX/
 .AppleDouble
 .LSOverride
-Icon[]
+Icon[
+]
 
 # Resource forks
 ._*
@@ -30,7 +31,8 @@ Icon[]
 .file
 .disk_label*
 lost+found
-.HFS+ Private Directory Data[]
+.HFS+ Private Directory Data[
+]
 
 # Directories potentially created on remote AFP share
 .AppleDB
@@ -304,14 +306,6 @@ gemini-debug.log
 # replit.nix
 
 # ===== Project =====
-# Instructions for agents stay local; see WORKFLOW.md.
-AGENTS.md
-CLAUDE.md
-# Where agents install skills, including this repository's own when tested locally.
-.agents/
-.claude/
-.cursor/
-
 # Secrets never reach the history; the example documents the variables without values.
 .env
 .env.*

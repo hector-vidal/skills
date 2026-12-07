@@ -8,7 +8,7 @@ The project bootstrap standard this repository follows asks for three things tha
 
 | The standard asks | Here | Why |
 | --- | --- | --- |
-| The project type in the first paragraph of `AGENTS.md` | In the first paragraph of this file | `AGENTS.md` and `CLAUDE.md` are in `.gitignore`: instructions for agents stay local |
+| The project type in the first paragraph of `AGENTS.md` | In the first paragraph of this file | `AGENTS.md` and `CLAUDE.md` are not versioned in a public repository: instructions for agents stay local |
 | `CONTRIBUTING.md`, `CHANGELOG.md` and a pull request template only in production projects | Present in an experiment | The repository is public, and anyone can open an issue or a pull request |
 | Documents in Spanish | Every document in English | The skills are in English and the readers are outside contributors |
 

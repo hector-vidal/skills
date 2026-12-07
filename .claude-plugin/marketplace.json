@@ -37,6 +37,13 @@
       "source": "./",
       "strict": false,
       "skills": ["./skills/itil-service-management", "./skills/pmbok-tailoring"]
+    },
+    {
+      "name": "presentations",
+      "description": "PowerPoint-compatible decks built with AI",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/claude-design-deck"]
     }
   ]
 }
